@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/a01077365221-star/20261209Movie.git/static/css/main.dc4d6ff2.css",
+    "main.js": "/a01077365221-star/20261209Movie.git/static/js/main.2b79709e.js",
+    "static/media/image44.svg": "/a01077365221-star/20261209Movie.git/static/media/image44.6c14c0ba5b53e326546ece98f7733afc.svg",
+    "index.html": "/a01077365221-star/20261209Movie.git/index.html",
+    "main.dc4d6ff2.css.map": "/a01077365221-star/20261209Movie.git/static/css/main.dc4d6ff2.css.map",
+    "main.2b79709e.js.map": "/a01077365221-star/20261209Movie.git/static/js/main.2b79709e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc4d6ff2.css",
+    "static/js/main.2b79709e.js"
+  ]
+}
