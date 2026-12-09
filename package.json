@@ -1,7 +1,7 @@
 {
   "name": "movie",
   "version": "0.1.0",
-  "homepage": "https://github.com/a01077365221-star/20261209Movie.git",
+  "homepage": "https://a01077365221-star.github.io/20261209Movie/",
   "private": true,
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
