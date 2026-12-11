@@ -15,7 +15,7 @@ import Details from './pages/Details.js'; //선택한 영화상세보기 페이�
 function App() {
   return (
     <>
-      <BrowserRouter>
+      <BrowserRouter basename="/20261209Movie">
         <div className="layout">
           <Header />
           <div className="content_wrap">
@@ -30,7 +30,7 @@ function App() {
               <Route path='/:id' element={<Details />} />
 
               {/*주소가 맞지 않을 경우 notfound페이지로 이동 */}
-              <Route path='/*' element={<Notfound />} />
+              <Route path='*' element={<Notfound />} />
             </Routes>
             <Footer />
           </div>
